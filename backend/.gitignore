@@ -1,0 +1,29 @@
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+### OS ###
+.DS_Store
+
+### Logs ###
+*.log
+
+### Environment / secrets ###
+.env
+.env.local
+
+### Spring Boot ###
+HELP.md
